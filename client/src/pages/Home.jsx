@@ -20,9 +20,9 @@ function Home() {
         <img
           src="/hero.jpg"
           alt="Pratik Mane"
-          width="900"
-          height="1350"
-          className="h-full w-full rounded-[2rem] border border-line object-cover object-[50%_18%]"
+          width="819"
+          height="1024"
+          className="h-full w-full rounded-[2rem] border border-line object-cover object-[50%_30%]"
         />
         <figcaption className="absolute bottom-4 left-4 flex items-center gap-2.5 rounded-full bg-black/55 px-4 py-2 font-mono text-[11px] uppercase tracking-wide text-white backdrop-blur">
           <span className="h-2 w-2 rounded-full bg-emerald-400" />
